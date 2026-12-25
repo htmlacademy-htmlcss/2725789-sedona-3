@@ -1,7 +1,8 @@
 # Личный проект «Седона»
 
 * Студент: [Марина Шевченко](https://up.htmlacademy.ru/htmlcss-individual/3/user/2725789).
-* Наставник: `Неизвестно`.
+* Наставник: [Виктория Никитина](https://htmlacademy.ru/profile/id1217273).
+* Сайт: [Мой проект Сидона](https://maryryd.github.io/2725789-sedona-3/)
 
 ---
 
