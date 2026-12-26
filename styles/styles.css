@@ -812,7 +812,7 @@ img {
   color: #ffffff;
 }
 
-.control-input:focus+.control-label::before {
+.control-input:focus + .control-label::before {
   outline: 3px solid #83b3d3;
 }
 
@@ -820,11 +820,11 @@ img {
   opacity: 0.3;
 }
 
-.control-input:active+.control-label::before {
+.control-input:active + .control-label::before {
   outline: none;
 }
 
-.control-input:disabled+.control-label::before {
+.control-input:disabled + .control-label::before {
   outline: none;
 }
 
@@ -852,7 +852,7 @@ img {
   display: none;
 }
 
-.control-input:checked+.control-label::after {
+.control-input:checked + .control-label::after {
   display: block;
 }
 
@@ -1165,7 +1165,7 @@ img {
   border: #e5e5e5 solid 2px;
   border-radius: 4px;
   margin-left: 106px;
-  margin-right: 70px;
+  margin-right: 67px;
   padding-left: 21px;
   padding-right: 33px;
   color: #333333;
@@ -1191,8 +1191,8 @@ img {
 
 .display-type {
   display: flex;
-  gap: 10px;
-  width: 162px;
+  gap: 8px;
+  width: 164px;
   flex-wrap: wrap;
   justify-content: flex-end;
 }
@@ -1661,7 +1661,6 @@ img {
 
 .children-count .modal-text {
   margin-right: 0;
-  width: 50px;
   width: auto;
   padding-right: 7px;
   max-width: 96px;
@@ -1728,6 +1727,7 @@ img {
   position: relative;
   top: 1px;
   left: 10px;
+  display: block;
 }
 
 .number-control-container::before {
@@ -1859,7 +1859,7 @@ img {
 }
 
 .tooltip:hover .tooltip-wrapper,
-.tooltip-toggle:focus+.tooltip-wrapper {
+.tooltip-toggle:focus + .tooltip-wrapper {
   display: block;
 }
 
